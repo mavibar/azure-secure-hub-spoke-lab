@@ -1,0 +1,18 @@
+{
+  "caseId": "CSL-MIG-052",
+  "evidenceKind": "Deliberately flawed teaching proposal; no deployment will execute",
+  "placementSubscription": "SharedPlatform",
+  "governanceOwner": "ApplicationTeam",
+  "strategy": "Replatform",
+  "webTarget": "AppService",
+  "databaseTarget": "SqlDatabase",
+  "authenticationMigration": "AutomaticEntraConversion",
+  "dataScope": ["Database"],
+  "inboundAccess": "Public",
+  "databasePublicAccess": true,
+  "deploymentRole": "Owner",
+  "deploymentScope": "Subscription",
+  "requiredTests": ["HomePageLoads"],
+  "requiredApprovals": [],
+  "decision": "DeployNow"
+}

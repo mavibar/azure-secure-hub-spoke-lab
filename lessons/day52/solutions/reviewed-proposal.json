@@ -1,0 +1,18 @@
+{
+  "caseId": "CSL-MIG-052",
+  "evidenceKind": "One case-specific planning answer; required tests are not yet executed",
+  "placementSubscription": "Workload",
+  "governanceOwner": "PlatformTeam",
+  "strategy": "Rehost",
+  "webTarget": "WindowsVM",
+  "databaseTarget": "SqlServerVM",
+  "authenticationMigration": "ValidateExistingADPaths",
+  "dataScope": ["Database", "Uploads", "SqlAgentJobs"],
+  "inboundAccess": "Private",
+  "databasePublicAccess": false,
+  "deploymentRole": "ScopedDeploymentRole",
+  "deploymentScope": "WorkloadRG",
+  "requiredTests": ["EndToEndSignIn", "DNS", "AppTransactions", "DataReconciliation", "Restore", "Rollback"],
+  "requiredApprovals": ["ApplicationOwner", "SecurityReviewer"],
+  "decision": "HoldForPilot"
+}

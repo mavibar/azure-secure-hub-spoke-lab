@@ -1,0 +1,7 @@
+Evidence,Source,Destination,Purpose,ObservedDependency,ValidationStillNeeded
+E01,Browser,WebTier,User sign-in,Windows integrated authentication,Identity and authorization end-to-end
+E02,WebTier,SqlTier,Read and update requests,Application database,Transaction and connection compatibility
+E03,WebTier,FileTier,Read and write uploads,SMB share separate from database,File permissions and migrated document reconciliation
+E04,SqlAgent,ApplicationDatabase,Nightly reconciliation,SQL Server Agent job,Job definitions credentials schedule and output
+E05,WebTier,DirectoryAndDNS,Resolve names and authenticate,AD DS and DNS,Approved network path name resolution and authentication
+E06,Operations,Workload,Recover service,Database files configuration and job definitions,Application restore and rollback rehearsal

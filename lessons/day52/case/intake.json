@@ -1,0 +1,19 @@
+{
+  "caseId": "CSL-MIG-052",
+  "evidenceKind": "Fictional teaching case, not an Azure Migrate discovery export",
+  "application": "ServiceDesk Portal",
+  "users": 120,
+  "purpose": "Internal service requests and uploaded supporting documents",
+  "web": "IIS on Windows Server; ASP.NET Framework 4.8",
+  "authentication": "Windows integrated authentication against on-premises AD DS",
+  "database": "SQL Server 2019; one application database",
+  "scheduledWork": "SQL Server Agent nightly reconciliation job",
+  "uploads": "Separate SMB share; uploaded files are not inside the database",
+  "firstCutoverConstraint": "No application code or authentication redesign approved before the first pilot",
+  "networkRequirement": "Internal users only; no public database endpoint",
+  "platformResponsibility": "Subscription governance, approved identity and connectivity, central logging standards",
+  "workloadResponsibility": "Application, data migration, application configuration and end-to-end recovery testing",
+  "dataClassification": "Synthetic training data only",
+  "cutoverEvidence": "Successful identity, DNS, transactions, data reconciliation, restore and rollback rehearsals; owner and security review",
+  "nextSession": "A small, separately costed pilot. Today's design does not authorize a full enterprise deployment."
+}
